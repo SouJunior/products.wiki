@@ -1,4 +1,4 @@
-Pilar: Social Media
+
 
 Visão Geral
 Nome da Squad: [Social Midia]
